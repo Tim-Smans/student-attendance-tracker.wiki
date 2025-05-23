@@ -24,16 +24,16 @@ The Student Attendance Tracker uses:
 - [Installation Guide](./Installation)  
   Step-by-step instructions to set up the system on a Raspberry Pi and deploy the backend/frontend.
 
-- [Backend API Reference](./API-Reference.md)  
+- [Backend API Reference](./API-Reference)  
   Documentation of available endpoints, payloads, and expected responses.
 
-- [Frontend Usage Guide](./Frontend-Guide.md)  
+- [Frontend Usage Guide](./Frontend-Guide)  
   How to use the web interface to view, manage, and export attendance records.
 
-- [Setting up a domain](./Domain-Setup.md)  
+- [Setting up a domain](./Domain-Setup)  
   How to use the web interface to view, manage, and export attendance records.
 
-- [Troubleshooting](./Troubleshooting.md)  
+- [Troubleshooting](./Troubleshooting)  
   Common issues and how to fix them.
 
 ---
