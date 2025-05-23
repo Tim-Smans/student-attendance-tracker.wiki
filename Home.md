@@ -31,7 +31,7 @@ The Student Attendance Tracker uses:
   How to use the web interface to view, manage, and export attendance records.
 
 - [Setting up a domain](./Domain-Setup)  
-  How to use the web interface to view, manage, and export attendance records.
+  Guide of how to link a domain to the external Kubernetes IP
 
 - [Troubleshooting](./Troubleshooting)  
   Common issues and how to fix them.
