@@ -18,10 +18,10 @@ The Student Attendance Tracker uses:
 
 ## Pages
 
-- [Project Architecture](./Project-Architecture.md)  
+- [Project Architecture](./Project-Architecture)  
   Detailed breakdown of the system components, data flow, and deployment strategy.
 
-- [Installation Guide](./Installation.md)  
+- [Installation Guide](./Installation)  
   Step-by-step instructions to set up the system on a Raspberry Pi and deploy the backend/frontend.
 
 - [Backend API Reference](./API-Reference.md)  
