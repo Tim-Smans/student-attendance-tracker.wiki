@@ -16,7 +16,7 @@ The Student Attendance Tracker uses:
 
 ---
 
-## 🗂️ Pages
+## Pages
 
 - [Project Architecture](./Project-Architecture.md)  
   Detailed breakdown of the system components, data flow, and deployment strategy.
