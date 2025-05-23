@@ -30,6 +30,9 @@ The Student Attendance Tracker uses:
 - [Frontend Usage Guide](./Frontend-Guide.md)  
   How to use the web interface to view, manage, and export attendance records.
 
+- [Setting up a domain](./Domain-Setup.md)  
+  How to use the web interface to view, manage, and export attendance records.
+
 - [Troubleshooting](./Troubleshooting.md)  
   Common issues and how to fix them.
 
